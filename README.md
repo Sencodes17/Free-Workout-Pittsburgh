@@ -5,8 +5,6 @@ A data-driven comparison of Pittsburgh neighborhoods for free outdoor activity u
 ## Author and project details
 - Author: Seneca Barton
 - Pitt email: SEB362@pitt.edu
-- Canvas group number: pending professor response
-- All analysis notebooks below belong to Seneca Barton. No additional contributors are claimed.
 
 ## Main result
 **Squirrel Hill South** ranks first with **67.53/100** under equal weights. **South Side Slopes** is second with **60.52/100**. South Side Slopes leads the stairs category.
