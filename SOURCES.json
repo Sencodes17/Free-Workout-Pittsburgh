@@ -1,0 +1,32 @@
+[
+  {
+    "file": "steps.csv",
+    "title": "City of Pittsburgh Steps",
+    "page": "https://data.wprdc.org/dataset/city-steps",
+    "download": "Uploaded lab copy recovered from the existing individual notebook",
+    "snapshot": "Lab copy uploaded November 11, 2026; source observation date not established",
+    "license": "Creative Commons Attribution",
+    "sha256": "1a1305d0cacf13fa4fd109a1d097c3806f6d26e2166ef587164b0e69efd29098",
+    "publisher": "City of Pittsburgh via WPRDC"
+  },
+  {
+    "file": "courts.csv",
+    "title": "City of Pittsburgh Courts and Rinks",
+    "page": "https://data.wprdc.org/dataset/city-of-pittsburgh-courts",
+    "download": "https://data.wprdc.org/datastore/dump/a5b71bfa-840c-4c86-8f43-07a9ae854227",
+    "snapshot": "Downloaded December 4, 2026, America/New_York; publisher warns feed has not updated since 2021",
+    "license": "Creative Commons Attribution",
+    "sha256": "e63197e0c44dd34129c7640ac5152fd27ea69e07a889e73a2e8a89e26e751171",
+    "publisher": "City of Pittsburgh via WPRDC"
+  },
+  {
+    "file": "playgrounds.csv",
+    "title": "City of Pittsburgh Playgrounds",
+    "page": "https://data.wprdc.org/dataset/playgrounds",
+    "download": "https://data.wprdc.org/datastore/dump/47350364-44a8-4d15-b6e0-5f79ddff9367",
+    "snapshot": "Downloaded December 4, 2026, America/New_York; publisher warns feed has not updated since 2021",
+    "license": "Creative Commons Attribution",
+    "sha256": "edab201bb3552420d38a645feea10798d548656a8ea11d118b7127919b8c695a",
+    "publisher": "City of Pittsburgh via WPRDC"
+  }
+]
